@@ -5,7 +5,7 @@ The versions of the design, newest first. The print files and STLs here are v7.
 ## v7 (2026-11-25)
 
 - The window and the numbers move towards the centre: 0.56, 0.59 and 0.67 mm at 70, 80 and 100 %. At the top of the window, the low point of the disc's wavy edge could show as a small dark spot when seen at an angle.
-- Faster files for the 0.2 nozzle: the disc's white and the case colour print at 2 mm³/s instead of Bambu's 1 mm³/s. The numbers and letters keep their own speed, and the lines next to them are capped so none goes faster than before. 80 % case: 2 h 50 down to 1 h 59.
+- Faster files for the 0.2 nozzle: the disc's white and the case colour print at 2 mm³/s instead of Bambu's 1 mm³/s. The numbers and letters keep their own speed, and the lines next to them are capped so none goes faster than before. 80 % case: 2 h 50 down to 1 h 59. Not yet checked on a print: the hidden fill printed at 2 mm³/s (the back of the case, the underside of the disc).
 - A v7 disc needs a v7 case. For a disc printed from v6, `VER=v6.4 bash model/build.sh` builds a case with the new window that fits it.
 
 ## v6 (2026-11-23 and 24)
